@@ -3,3 +3,4 @@
 していないと思います。
 
 というか、名取本人が配信でさなボタン(2)を使ってたりするので、いいんじゃね？
+（[利用規約を挙げて長々と書いてあるものが読みたい人はこちらからどうぞ。](https://github.com/sanabutton/sanabutton.github.io/wiki/Q&A/a896e112046d4dfacfadb29283d9a9b63d47283a)）
